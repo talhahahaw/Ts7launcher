@@ -1,1 +1,1 @@
-# Ts7launcher
+# TS7launcher
